@@ -1,0 +1,9 @@
+| Project               | Python concepts      | Real-world application            |
+|-----------------------|----------------------|-----------------------------------|
+| Service checker       | subprocess           | Check systemd services            |
+| Disk monitoring       | subprocess, regex    | Monitor disk utilization          |
+| Log analyzer          | File handling, regex | Identify errors in logs           |
+| Backup automation     | shutil, pathlib      | Automate backups                  |
+| Server health checker | subprocess, logging  | Collect server health             |
+| Disk alert system     | subprocess, SMTP/API | Alert when disk usage exceeds 80% |
+| Monitoring database   | PostgreSQL, Python   | Store historical server metrics   |

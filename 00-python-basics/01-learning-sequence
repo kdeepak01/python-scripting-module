@@ -1,0 +1,15 @@
+| Order | Module               | What you will learn                     |
+|-------|----------------------|-----------------------------------------|
+| 1     |  Python Basics       | Variables, loops, functions, conditions |
+| 2     |  subprocess          | Execute Linux commands from Python      |
+| 3     |  os                  | Operating system interaction            |
+| 4     |  pathlib             | File and directory path management      |
+| 5     |  shutil              | Copy, move, delete and backup           |
+| 6     |  File Handling       | Read and write configuration/log files  |
+| 7     |  Logging             | Production-style application logging    |
+| 8     |  Exception Handling  | Handle failures gracefully              |
+| 9     |  Regular Expressions | Extract information from logs           |
+| 10    | JSON/CSV             | Process structured data                 |
+| 11    | Requests             | Interact with REST APIs                 |
+| 12    | PostgreSQL           | Store monitoring and automation data    |
+| 13    | Testing              | Write tests using pytest                |

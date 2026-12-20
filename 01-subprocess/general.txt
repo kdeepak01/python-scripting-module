@@ -1,0 +1,8 @@
+## capture_output=True   ===>> Captures stdout and stderr
+## text=True             ===>> Returns output as a string instead of bytes
+
+Three important attributes::
+	1. result.stdout                ===>>   Normal command output
+	2. result.stderr                ===>>   Error messages
+	3. result.returncode            ===>>   Command exit status
+   Here result is a variable.
