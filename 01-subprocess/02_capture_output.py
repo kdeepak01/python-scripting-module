@@ -7,3 +7,5 @@ result = subprocess.run(
 )
 
 print(result.stdout)
+print(result)
+print(type(result))
